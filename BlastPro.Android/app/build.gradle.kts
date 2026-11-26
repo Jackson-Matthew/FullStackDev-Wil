@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     val apiBaseUrl = providers.gradleProperty("blastProApiUrl")
-        .orElse("https://blastpro-api-2c61c74b-hnaxb6c4anfbh0cd.southafricanorth-01.azurewebsites.net/")
+        .orElse("https://blastpro-api.runasp.net/")
         .get()
 
     defaultConfig {
