@@ -24,3 +24,8 @@ packages/
 # Local messages contain private one time password reset links
 **/App_Data/PasswordReset/
 **/App_Data/AccountMail/
+
+# Hosting secrets: production settings and publish profiles hold DB passwords and the JWT key
+BlastPro.Api/appsettings.Production.json
+**/Properties/PublishProfiles/
+*.PublishSettings

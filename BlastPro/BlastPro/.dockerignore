@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+BlastPro.Tests/
+Dockerfile
+.dockerignore

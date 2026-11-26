@@ -1,0 +1,14 @@
+# Render Blueprint for the BlastPro MVC site (free plan).
+# The API and database are hosted on MonsterASP.NET; see BlastPro/DEPLOY-MONSTER.md.
+services:
+  - type: web
+    name: blastpro-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./BlastPro/BlastPro/Dockerfile
+    dockerContext: ./BlastPro/BlastPro
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: ApiBaseUrl
+        sync: false # asked for on first deploy: https://<your-site>.runasp.net
